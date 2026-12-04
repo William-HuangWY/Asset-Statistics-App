@@ -8,7 +8,7 @@ const props = defineProps({
 <template>
   <div class="p-4 rounded border bg-stone-50 dark:bg-slate-900 border-stone-300 dark:border-slate-600">
     <div class="mb-4 flex items-center justify-between">
-      <h3 class="flex items-center gap-1.5 text-base font-bold">
+      <h3 class="flex items-center gap-1.5 text-base font-bold text-stone-800 dark:text-slate-300">
         <i class="fa-solid fa-table-list pr-1"></i>{{ $t('list.title') }}
       </h3>
       <button class="text-sm cursor-pointer text-violet-900 dark:text-violet-300 hover:underline">{{ $t('list.button') }}</button>
